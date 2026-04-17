@@ -1,0 +1,15 @@
+/Users/malik/csharp-journey/ConsoleApp2/bin/Debug/net10.0/ConsoleApp2
+/Users/malik/csharp-journey/ConsoleApp2/bin/Debug/net10.0/ConsoleApp2.deps.json
+/Users/malik/csharp-journey/ConsoleApp2/bin/Debug/net10.0/ConsoleApp2.runtimeconfig.json
+/Users/malik/csharp-journey/ConsoleApp2/bin/Debug/net10.0/ConsoleApp2.dll
+/Users/malik/csharp-journey/ConsoleApp2/bin/Debug/net10.0/ConsoleApp2.pdb
+/Users/malik/csharp-journey/ConsoleApp2/obj/Debug/net10.0/ConsoleApp2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/malik/csharp-journey/ConsoleApp2/obj/Debug/net10.0/ConsoleApp2.AssemblyInfoInputs.cache
+/Users/malik/csharp-journey/ConsoleApp2/obj/Debug/net10.0/ConsoleApp2.AssemblyInfo.cs
+/Users/malik/csharp-journey/ConsoleApp2/obj/Debug/net10.0/ConsoleApp2.csproj.CoreCompileInputs.cache
+/Users/malik/csharp-journey/ConsoleApp2/obj/Debug/net10.0/ConsoleApp2.sourcelink.json
+/Users/malik/csharp-journey/ConsoleApp2/obj/Debug/net10.0/ConsoleApp2.dll
+/Users/malik/csharp-journey/ConsoleApp2/obj/Debug/net10.0/refint/ConsoleApp2.dll
+/Users/malik/csharp-journey/ConsoleApp2/obj/Debug/net10.0/ConsoleApp2.pdb
+/Users/malik/csharp-journey/ConsoleApp2/obj/Debug/net10.0/ConsoleApp2.genruntimeconfig.cache
+/Users/malik/csharp-journey/ConsoleApp2/obj/Debug/net10.0/ref/ConsoleApp2.dll

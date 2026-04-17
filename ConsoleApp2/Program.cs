@@ -1,0 +1,12 @@
+﻿int age = 27;
+string FirstName = "Malik";
+string LastName = "Winters";
+bool passed = true;
+char LetterGrade = 'B';
+Double Percentage = 10.354;
+int add = 10 + 5;
+int sub = 10-5;
+int multi = 10 * 5;
+int div = 30 / 2;
+int mod = 30 % 12;
+Console.WriteLine(mod);
